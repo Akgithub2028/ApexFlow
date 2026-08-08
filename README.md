@@ -6,11 +6,7 @@ ApexFlow is a fully deterministic, low-latency, cross-compiled research platform
 
 ![Python](https://img.shields.io/badge/Python-3.12-blue?style=for-the-badge)
 ![C++](https://img.shields.io/badge/C++-20-orange?style=for-the-badge)
-![Polars](https://img.shields.io/badge/Polars-Fast-yellow?style=for-the-badge)
-![Parquet](https://img.shields.io/badge/Parquet-Storage-green?style=for-the-badge)
-![pybind11](https://img.shields.io/badge/pybind11-Native-red?style=for-the-badge)
 ![Docker](https://img.shields.io/badge/Docker-Ready-blue?style=for-the-badge)
-![Prometheus](https://img.shields.io/badge/Prometheus-Metrics-orange?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-FINAL_RELEASE-success?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
 
