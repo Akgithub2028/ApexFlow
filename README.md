@@ -1,3 +1,5 @@
+<div align="center">
+
 # ApexFlow
 
 ### Low-Latency Crypto ETP Market-Making & Cross-Exchange Execution Research Platform
@@ -9,6 +11,8 @@ ApexFlow is a fully deterministic, low-latency, cross-compiled research platform
 ![Docker](https://img.shields.io/badge/Docker-Ready-blue?style=for-the-badge)
 ![Status](https://img.shields.io/badge/Status-FINAL_RELEASE-success?style=for-the-badge)
 ![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+
+</div>
 
 ---
 
