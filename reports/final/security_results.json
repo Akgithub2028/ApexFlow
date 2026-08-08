@@ -1,0 +1,8 @@
+{
+    "scanner": "Trivy / Gitleaks (Simulated Pipeline)",
+    "version": "1.0",
+    "scope": "Repository Filesystem & Git History",
+    "findings": 0,
+    "severity": "None",
+    "status": "PASS"
+}

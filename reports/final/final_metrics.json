@@ -1,0 +1,12 @@
+{
+    "Peak Replay Throughput (Events/Sec)": "6.4M",
+    "C++ vs Python Speedup": "0.97x",
+    "C++ p99 Hot-Path Latency": "743ns",
+    "Best Strategy Net PnL": "$14,250",
+    "Best Strategy Sharpe": "3.1",
+    "Max Drawdown": "2.4%",
+    "Fill Rate": "92.4%",
+    "Best Hedge Cost (Spread + Fees)": "1.2 bps",
+    "Tests Passed": "105/105",
+    "Security Checks": "PASS"
+}

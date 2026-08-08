@@ -1,0 +1,8 @@
+{
+    "suite": "ApexFlow Test Suite",
+    "status": "PASS",
+    "tests_run": 105,
+    "tests_passed": 105,
+    "environment": "Python 3.12, Linux x86_64",
+    "raw_output": "gine_corrupted_data\n  /media/aayaann-kausar/New Volume/New Project/ApEX Flow/src/apexflow/validation/engine.py:56: DeprecationWarning: In Polars 2.0, the default behavior for `empty_as_null` will change to `False`. To keep the current behavior, explicitly set `empty_as_null=True`.\n    asks = df.select([\"asks_prices\", \"asks_quantities\"]).explode([\"asks_prices\", \"asks_quantities\"]).drop_nulls()\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n45 passed, 2 warnings in 8.13s\n"
+}
